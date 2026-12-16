@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificats - Iker Mouta</title>
+    <link rel="stylesheet" href="certificats.css">
+</head>
+<body>
+
+    <header>
+        <h1>Els meus certificats</h1>
+        <nav>
+            <a href="../portafolis.html">Tornar al portafolis</a>
+            <a href="https://www.linkedin.com/in/iker-mouta-portillo-03ba4035a/" target="_blank" rel="noopener noreferrer">El meu LinkedIn</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="certificats">
+            <h2>Certificats obtinguts</h2>
+
+            <div class="contenidor_certificats">
+
+                <article class="targeta_certificat">
+                    <img src="img/certificat1.jpg" alt="Certificat de HTML5 i CSS3" class="imatge_certificat">
+                    <h3>HTML5 i CSS3</h3>
+                    <p>OpenWebinars · 10 hores</p>
+                    <p>10 de maig de 2025</p>
+                </article>
+
+                <article class="targeta_certificat">
+                    <img src="img/certificat2.jpg"
+                        alt="Certificat d'introducció a la programació amb pseudocodi" class="imatge_certificat">
+                    <h3>Introducció a la programació amb Pseudocodi</h3>
+                    <p>OpenWebinars · 12 hores</p>
+                    <p>10 de maig de 2025</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="enllac_linkedin">
+            <h2>Vols saber-ne més?</h2>
+            <p>Pots visitar el meu perfil de LinkedIn per consultar la meva activitat professional i formativa.</p>
+            <a href="https://www.linkedin.com/in/iker-mouta-portillo-03ba4035a/" target="_blank" rel="noopener noreferrer" class="boto">
+                Visitar el meu LinkedIn
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p id="peu-pagina"></p>
+    </footer>
+
+    <!-- Finestra per ampliar els certificats -->
+    <div id="finestra-certificat" class="finestra">
+        <button id="tancar-certificat" aria-label="Tancar imatge">&times;</button>
+        <img id="imatge-ampliada" src="" alt="Certificat ampliat">
+    </div>
+
+    <script src="certificats.js"></script>
+</body>
+</html>
