@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolis Iker Mouta</title>
+    <link rel="stylesheet" href="portafolis.css">
+</head>
+<body>
+
+    <!-- Capçalera -->
+    <header>
+        <nav>
+            <a href="#inici">Inici</a>
+            <a href="#sobremi">Sobre mi</a>
+            <a href="#habilitats">Habilitats</a>
+            <a href="#projectes">Projectes</a>
+            <a href="#formacio">Formació</a>
+            <a href="#contacte">Contacte</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Inici -->
+        <section id="inici">
+            <h2>Iker Mouta Portillo</h2>
+            <p>Estudiant de DAW i aspirant a programador</p>
+            <img src="img/imatgeCara.jpeg" alt="Fotografia d'Iker Mouta" class="imatge_cara">
+            <a href="#sobremi" class="boto">Descobreix més</a>
+        </section>
+
+        <!-- Sobre mi -->
+        <section id="sobremi" class="animacio">
+            <h2>Sobre mi</h2>
+            <p>Hola, soc l'Iker Mouta, un estudiant de DAW i un interessat per la programació.</p>
+            <p>Durant els meus estudis, he estudiat diversos llenguatges de programació com HTML, CSS, JavaScript i PHP. També he fet alguns projectes personals que m'han permès millorar les meves habilitats.</p>
+            <p>El meu objectiu és continuar aprenent i creixent com a programador, seguir fent projectes i millorar les meves habilitats.</p>
+        </section>
+
+        <!-- Habilitats -->
+        <section id="habilitats" class="animacio">
+            <h2>Habilitats</h2>
+            <p>Selecciona un llenguatge per veure un exemple del seu codi:</p>
+
+            <div class="contenidor_habilitats">
+
+                <button class="habilitat" data-codi="html">HTML</button>
+
+                <button class="habilitat" data-codi="css">CSS</button>
+
+                <button class="habilitat" data-codi="javascript">JavaScript</button>
+
+                <button class="habilitat" data-codi="php">PHP</button>
+
+            </div>
+
+            <div id="informacio-habilitat">
+                <p>Selecciona un llenguatge per veure un exemple de codi.</p>
+            </div>
+        </section>
+
+        <!-- Projectes -->
+        <section id="projectes" class="animacio">
+            <h2>Projectes</h2>
+            <p>Aquí hi ha alguns dels meus projectes:</p>
+
+            <div class="contenidor_projectes">
+
+                <a class="targeta_projecte" href="projecte1/index.html">
+                    <h3>Projecte 1</h3>
+                    <p>Fes clic per veure el projecte.</p>
+                </a>
+
+                <a class="targeta_projecte" href="https://parchis-online.wasmer.app/">
+                    <h3>Projecte 2</h3>
+                    <p>Fes clic per veure el projecte.</p>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Formació -->
+        <section id="formacio" class="animacio">
+            <h2>Formació</h2>
+            <p>Actualment estic estudiant el CFGS de DAW a l'Institut Baix Camp. Abans d'això, vaig estudiar el CFGM de SMX al mateix centre.</p>
+            <p>També he fet cursos de programació i desenvolupament web.</p>
+
+            <a href="certificats/certificats.html" class="boto">Veure certificats</a>
+        </section>
+
+        <!-- Contacte -->
+        <section id="contacte" class="animacio">
+            <h2>Contacte</h2>
+            <p><img src="img/imatgeCorreu.jpg" alt="" class="imatges_contacte"><a href="mailto:ikermopo@gmail.com">ikermopo@gmail.com</a></p>
+            <p><img src="img/imatgeTelefon.jpg" alt="" class="imatges_contacte">622 88 03 39</p>
+            <p><img src="img/imatgeCasa.jpg" alt="" class="imatges_contacte">Reus</p>
+        </section>
+
+    </main>
+
+    <!-- Peu de pàgina -->
+    <footer>
+        <p id="peu-pagina"></p>
+    </footer>
+
+    <button id="tornar-amunt" aria-label="Tornar a l'inici">↑</button>
+
+    <script src="portafolis.js"></script>
+
+</body>
+</html>
